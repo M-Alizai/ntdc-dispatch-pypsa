@@ -1,0 +1,128 @@
+name,bus,carrier,p_nom,committable,efficiency,marginal_cost,p_min_pu,p_max_pu,ramp_limit_up,ramp_limit_down
+"UCH (upto 152,375 MWh)",NGC,Gas,586,FALSE,0.4829,11.2,0,1,0.1,0.1
+"LIBERTY Power (Upto 61,904 MWh)",NGC,Gas,235,FALSE,0.4234,17.28,0,1,0.1,0.1
+Thar Coal Block-I,NGC,Local Coal,1320,FALSE,0.39,19.41,0,1,0.08,0.08
+Engro Power Thar,NGC,Local Coal,660,FALSE,0.4082,20.93,0,1,0.08,0.08
+Thar Energy Limited,NGC,Local Coal,330,FALSE,0.3992,21.01,0,1,0.08,0.08
+Thal NOVA,NGC,Local Coal,330,FALSE,0.4,21.01,0,1,0.08,0.08
+747 MW GUDDU (CC),NGC,Gas,747,FALSE,0.4,34.85,0,1,0.1,0.1
+Foundation Power,NGC,Gas,179,FALSE,0.4723,40.28,0,1,0.1,0.1
+EngroPowerGen(Qadir Pur),NGC,Gas,227,FALSE,0.4168,42.05,0,1,0.1,0.1
+UCH-II,NGC,Gas,404,FALSE,0.5081,50.8,0,1,0.1,0.1
+PORT QASIM,NGC,Imported Coal,1320,FALSE,0.4064,54.47,0,1,0.08,0.08
+Lucky Electric Power Company,NGC,Imported Coal,660,FALSE,0.4064,54.98,0,1,0.08,0.08
+Jamshoro (Coal),NGC,Imported Coal,1320,FALSE,0.4064,55.79,0,1,0.08,0.08
+Sahiwal Power,NGC,Imported Coal,1320,FALSE,0.39,71.74,0,1,0.08,0.08
+China Power HUB Gen CO,NGC,Imported Coal,1320,FALSE,0.3857,71.75,0,1,0.05,0.08
+NPPMC - HBS (CC) (RLNG),NGC,RLNG,1277,FALSE,0.6226,113.44,0,1,0.1,0.1
+NPPMC - Baloki (CC) (RLNG),NGC,RLNG,1276,FALSE,0.6233,114.5,0,1,0.1,0.1
+Punjab Thermal Power (RLNG),NGC,RLNG,1263,FALSE,0.6113,114.68,0,1,0.1,0.1
+QATPL - Bhikki (CC) (RLNG),NGC,RLNG,1231,FALSE,0.6282,115.59,0,1,0.1,0.1
+Orient Power Company Ltd (RLNG),NGC,RLNG,225,FALSE,0.4971,139.3,0,1,0.1,0.1
+Halmore Power (RLNG),NGC,RLNG,225,FALSE,0.5,141.06,0,1,0.1,0.1
+Sapphire Electric Co-RLNG,NGC,RLNG,235,FALSE,0.4993,141.28,0,1,0.1,0.1
+Nandipur (CC) (RLNG),NGC,RLNG,567,FALSE,0.42,141.31,0,1,0.1,0.1
+Saif Power (RLNG),NGC,RLNG,225,FALSE,0.5001,141.44,0,1,0.1,0.1
+KAPCO Block-I  (RLNG),NGC,RLNG,400,FALSE,0.43,149.39,0,1,0.1,0.1
+KAPCO Block-II (RLNG),NGC,RLNG,900,FALSE,0.43,163.17,0,1,0.1,0.1
+FKPCL (RLNG),NGC,RLNG,170,FALSE,0.4197,164.9,0,1,0.1,0.1
+Liberty Power Tech Limited (RFO),NGC,RFO,202,FALSE,0.46,166.6,0,1,0.1,0.1
+Nishat Power Ltd (RFO),NGC,RFO,202,FALSE,0.4615,167.54,0,1,0.1,0.1
+Attock Gen (RFO),NGC,RFO,165,FALSE,0.4634,169.39,0,1,0.1,0.1
+Nishat Chunian Power Ltd (RFO),NGC,RFO,202,FALSE,0.46,169.77,0,1,0.1,0.1
+KEL (RFO),NGC,RFO,131,FALSE,0.441,169.93,0,1,0.1,0.1
+Davis Energen (RLNG),NGC,RLNG,10.5,FALSE,0.4,174.98,0,1,0.1,0.1
+Narowal Power (RFO),NGC,RFO,214,FALSE,0.4663,196.67,0,1,0.1,0.1
+Chashma Nuclear-II,NGC,Nuclear,325,FALSE,0.6,24.38,0.69,1,0.05,0.05
+Karachi Nuclear-3,NGC,Nuclear,1145,FALSE,0.6,39.75,0.69,1,0.05,0.05
+Chashma Nuclear-IV,NGC,Nuclear,340,FALSE,0.6,59.37,0.69,1,0.05,0.05
+Karachi Nuclear-2,NGC,Nuclear,1145,FALSE,0.6,37.26,0.69,1,0.05,0.05
+Chashma Nuclear-III,NGC,Nuclear,340,FALSE,0.6,59.68,0.69,1,0.05,0.05
+Chashma Nuclear-I,NGC,Nuclear,325,FALSE,0.6,22.43,0.69,1,0.05,0.05
+Gomal Zam,NGC,Hydro,17,FALSE,0.9,0,0,1,0.5,0.5
+Jinnah Hydel Power Station,NGC,Hydro,96,FALSE,0.9,0,0,1,0.5,0.5
+Chitral Hydel Power Station,NGC,Hydro,1,FALSE,0.9,0,0,1,0.5,0.5
+Renala,NGC,Hydro,1,FALSE,0.9,0,0,1,0.5,0.5
+Golen Gol,NGC,Hydro,108,FALSE,0.9,0,0,1,0.5,0.5
+Rasul Hydel Power Station,NGC,Hydro,22,FALSE,0.9,0,0,1,0.5,0.5
+Shadiwal Power Station,NGC,Hydro,14,FALSE,0.9,0,0,1,0.5,0.5
+New Bong Escape,NGC,Hydro,84,FALSE,0.9,0,0,1,0.5,0.5
+Chichoki,NGC,Hydro,13,FALSE,0.9,0,0,1,0.5,0.5
+Khan Khwar Hydel Power Station,NGC,Hydro,72,FALSE,0.9,0,0,1,0.5,0.5
+Malakand-III,NGC,Hydro,84,FALSE,0.9,0,0,1,0.5,0.5
+Gulpur,NGC,Hydro,100,FALSE,0.9,0,0,1,0.5,0.5
+Nandipur Hydel Power Station,NGC,Hydro,14,FALSE,0.9,0,0,1,0.5,0.5
+Dargai,NGC,Hydro,20,FALSE,0.9,0,0,1,0.5,0.5
+Mangla Power Station,NGC,Hydro,1000,FALSE,0.9,0,0,1,0.5,0.5
+Allai Khwar,NGC,Hydro,121,FALSE,0.9,0,0,1,0.5,0.5
+Warsak Hydel Power Plant,NGC,Hydro,243,FALSE,0.9,0,0,1,0.5,0.5
+Karot,NGC,Hydro,720,FALSE,0.9,0,0,1,0.5,0.5
+Kurram Garhi,NGC,Hydro,4,FALSE,0.9,0,0,1,0.5,0.5
+Chashma Hydel Power Station,NGC,Hydro,184,FALSE,0.9,0,0,1,0.5,0.5
+Patrind,NGC,Hydro,147,FALSE,0.9,0,0,1,0.5,0.5
+Duber Khwar Hydel Power Station,NGC,Hydro,130,FALSE,0.9,0,0,1,0.5,0.5
+Daral Khwar Hydro Power Station,NGC,Hydro,37,FALSE,0.9,0,0,1,0.5,0.5
+Ghazi Barotha,NGC,Hydro,1450,FALSE,0.9,0,0,1,0.5,0.5
+Suki Kinari,NGC,Hydro,884,FALSE,0.9,0,0,1,0.5,0.5
+Jagran-I,NGC,Hydro,30,FALSE,0.9,0,0,1,0.5,0.5
+Jabban Hydel Power Station,NGC,Hydro,22,FALSE,0.9,0,0,1,0.5,0.5
+Tarbela,NGC,Hydro,3478,FALSE,0.9,0,0,1,0.5,0.5
+NJHPC,NGC,Hydro,969,FALSE,0.9,0,0,1,0.5,0.5
+Tarbela4th Extension Project,NGC,Hydro,1410,FALSE,0.9,0,0,1,0.5,0.5
+Ranolia,NGC,Hydro,17,FALSE,0.9,0,0,1,0.5,0.5
+Sapphire Wind Power Company Limited,NGC,Wind,53,FALSE,1,0,0,1,,
+FFC Energy Limited,NGC,Wind,50,FALSE,1,0,0,1,,
+Gul Ahmed Wind Power,NGC,Wind,50,FALSE,1,0,0,1,,
+Yunus Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+UEP Wind Power,NGC,Wind,99,FALSE,1,0,0,1,,
+Master Wind Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Three Gorges Second Wind Farm Pakistan,NGC,Wind,50,FALSE,1,0,0,1,,
+Three Gorges Third Wind Farm Pakistan,NGC,Wind,50,FALSE,1,0,0,1,,
+Zorlu Enerji Pakistan,NGC,Wind,56,FALSE,1,0,0,1,,
+Three Gorges First Wind Farm Pakistan,NGC,Wind,50,FALSE,1,0,0,1,,
+Hydrochina Dawood Power,NGC,Wind,50,FALSE,1,0,0,1,,
+Sachal Energy Development,NGC,Wind,50,FALSE,1,0,0,1,,
+Tenaga Generasi,NGC,Wind,50,FALSE,1,0,0,1,,
+Hawa Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Metro Power Company,NGC,Wind,50,FALSE,1,0,0,1,,
+ACT Wind,NGC,Wind,30,FALSE,1,0,0,1,,
+Jhimpir Power,NGC,Wind,50,FALSE,1,0,0,1,,
+Foundation Wind Energy-I,NGC,Wind,50,FALSE,1,0,0,1,,
+Liberty Wind Power-I,NGC,Wind,50,FALSE,1,0,0,1,,
+DIN Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Tricon Boston-C,NGC,Wind,50,FALSE,1,0,0,1,,
+Tricon Boston-B,NGC,Wind,50,FALSE,1,0,0,1,,
+Foundation Wind Energy-II,NGC,Wind,50,FALSE,1,0,0,1,,
+Liberty Wind Power-II,NGC,Wind,50,FALSE,1,0,0,1,,
+Master Green Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Artistic Wind Power,NGC,Wind,50,FALSE,1,0,0,1,,
+Tricon Boston-A,NGC,Wind,50,FALSE,1,0,0,1,,
+Lakeside Energy Limited,NGC,Wind,50,FALSE,1,0,0,1,,
+Lucky Renewables,NGC,Wind,50,FALSE,1,0,0,1,,
+NASDA Green Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Gul Ahmed Electric,NGC,Wind,50,FALSE,1,0,0,1,,
+ACT2 DIN Wind,NGC,Wind,50,FALSE,1,0,0,1,,
+Indus Wind Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Zephyr Power,NGC,Wind,50,FALSE,1,0,0,1,,
+Artistic Energy,NGC,Wind,50,FALSE,1,0,0,1,,
+Metro Wind Power,NGC,Wind,60,FALSE,1,0,0,1,,
+AJ Power,NGC,Solar,12,FALSE,1,0,0,1,,
+Quaid E Azam Solar,NGC,Solar,100,FALSE,1,0,0,1,,
+Best Green Energy Pakistan,NGC,Solar,100,FALSE,1,0,0,1,,
+Appolo Solar Development Pakistan,NGC,Solar,100,FALSE,1,0,0,1,,
+Crest Energy Pakistan,NGC,Solar,100,FALSE,1,0,0,1,,
+Harappa Solar,NGC,Solar,18,FALSE,1,0,0,1,,
+Atlas Solar,NGC,Solar,100,FALSE,1,0,0,1,,
+HNDS Energy,NGC,Solar,50,FALSE,1,0,0,1,,
+Helios Power,NGC,Solar,50,FALSE,1,0,0,1,,
+Meridian Energy,NGC,Solar,50,FALSE,1,0,0,1,,
+Net Metering,NGC,Solar,7500,FALSE,1,0,0,1,,
+Hamza Sugar Mills,NGC,Bagasse,15,FALSE,0.3,0,0,0.9,0.1,0.1
+Chanar Energy,NGC,Bagasse,22,FALSE,0.3,0,0,0.9,0.1,0.1
+Thal Industries Corporation,NGC,Bagasse,41,FALSE,0.3,0,0,0.9,0.1,0.1
+Almoiz Industries,NGC,Bagasse,36,FALSE,0.3,0,0,0.9,0.1,0.1
+RYK Mills,NGC,Bagasse,40,FALSE,0.3,0,0,0.9,0.1,0.1
+Chiniot Power,NGC,Bagasse,63,FALSE,0.3,0,0,0.9,0.1,0.1
+JDW-III,NGC,Bagasse,27,FALSE,0.3,0,0,0.9,0.1,0.1
+JDW-II,NGC,Bagasse,26,FALSE,0.3,0,0,0.9,0.1,0.1
+Shahtaj Sugar Mills,NGC,Bagasse,32,FALSE,0.3,0,0,0.9,0.1,0.1

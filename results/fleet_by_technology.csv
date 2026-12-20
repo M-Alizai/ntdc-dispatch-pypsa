@@ -1,0 +1,12 @@
+carrier,Plants,Capacity (MW)
+Nuclear,6.0,3620.0
+Hydro,31.0,11492.0
+Bagasse,9.0,302.0
+Wind,36.0,1848.0
+Solar,11.0,8180.0
+Local Coal,4.0,2640.0
+Gas,6.0,2378.0
+Imported Coal,5.0,5940.0
+RLNG,13.0,8004.5
+RFO,6.0,1116.0
+Total,127.0,45520.5

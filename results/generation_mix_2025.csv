@@ -1,0 +1,11 @@
+carrier,Generation (GWh),Share (%),Capacity factor (%)
+Nuclear,25975.3,20.2,81.9
+Hydro,43280.1,33.6,43.0
+Bagasse,900.1,0.7,34.0
+Wind,3489.8,2.7,21.6
+Solar,13287.9,10.3,18.5
+Local Coal,17662.6,13.7,76.4
+Gas,11763.8,9.1,56.5
+Imported Coal,10094.9,7.8,19.4
+RLNG,2342.2,1.8,3.3
+RFO,61.5,0.0,0.6
